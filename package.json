@@ -9,7 +9,7 @@
     "url": "git+https://github.com/activescott/eslint-config.git"
   },
   "engines": {
-    "node": ">=22"
+    "node": "^22.13.0 || >=24"
   },
   "type": "module",
   "main": "dist/config.js",
