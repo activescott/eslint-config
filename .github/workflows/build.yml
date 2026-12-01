@@ -16,7 +16,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20]
+        node-version: [22, 24]
 
     steps:
       # https://github.com/actions/checkout
