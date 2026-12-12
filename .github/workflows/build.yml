@@ -20,7 +20,7 @@ jobs:
 
     steps:
       # https://github.com/actions/checkout
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Use Node.js ${{ matrix.node-version }}
         # https://github.com/actions/setup-node
@@ -46,7 +46,7 @@ jobs:
       id-token: write # to enable use of OIDC for trusted publishing and npm provenance    
     steps:
       # https://github.com/actions/checkout
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v4
         with:
