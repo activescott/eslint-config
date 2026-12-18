@@ -1,4 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>activescott/.github"]
+  "extends": ["github>activescott/.github"],
+  "packageRules": [
+    {
+      "description": "Preset 10 needs conventional-changelog-writer 9, which `npx semantic-release@24` does not load (#101)",
+      "matchPackageNames": ["conventional-changelog-conventionalcommits"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
+  ]
 }
