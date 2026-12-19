@@ -7,6 +7,12 @@
       "matchPackageNames": ["conventional-changelog-conventionalcommits"],
       "matchUpdateTypes": ["major"],
       "enabled": false
+    },
+    {
+      "description": "TypeScript 7 needs typescript-eslint and ts-jest releases whose typescript peer range includes 7, plus a tsconfig migration (baseUrl removed, rootDir required); see PR #91",
+      "matchPackageNames": ["typescript"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ]
 }
